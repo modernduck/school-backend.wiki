@@ -2,9 +2,9 @@
 
 after use firebase authentication, use firebase ID Token at Auth Header
 auth header
-`.....`
-`Authorization: Bearer <Firebase ID Token>`
-`....`
+`.....
+Authorization: Bearer <Firebase ID Token>
+....`
 
 
 ### Users
