@@ -9,7 +9,7 @@ Authorization: Bearer <Firebase ID Token>
 ....`
 
 ***
-
+https://github.com/firebase/functions-samples/blob/master/authorized-https-endpoint/functions/index.js
 
 ### Users
 
@@ -24,3 +24,8 @@ Authorization: Bearer <Firebase ID Token>
 
 Post
 /payments => create a payment with selected class
+{
+
+"
+
+}
